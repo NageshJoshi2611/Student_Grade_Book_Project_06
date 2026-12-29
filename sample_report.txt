@@ -1,0 +1,68 @@
+REPORT CARD | Asha Mehta | Roll: 1
+----------------------------------------
+Python               92.0
+Database             94.0
+Networking           90.0
+Web Development      88.0
+Average: 91.00
+Grade: A
+Result: PASS
+
+REPORT CARD | Rohan Patil | Roll: 2
+----------------------------------------
+Python               81.0
+Database             85.0
+Networking           79.0
+Web Development      83.0
+Average: 82.00
+Grade: B
+Result: PASS
+
+REPORT CARD | Neha Shah | Roll: 3
+----------------------------------------
+Python               74.0
+Database             78.0
+Networking           72.0
+Web Development      76.0
+Average: 75.00
+Grade: C
+Result: PASS
+
+REPORT CARD | Arjun Rao | Roll: 4
+----------------------------------------
+Python               65.0
+Database             68.0
+Networking           62.0
+Web Development      65.0
+Average: 65.00
+Grade: D
+Result: PASS
+
+REPORT CARD | Diya Joshi | Roll: 5
+----------------------------------------
+Python               55.0
+Database             58.0
+Networking           52.0
+Web Development      55.0
+Average: 55.00
+Grade: F
+Result: PASS
+
+REPORT CARD | Kabir Das | Roll: 6
+----------------------------------------
+Python               70.0
+Database             39.0
+Networking           66.0
+Web Development      65.0
+Average: 60.00
+Grade: D
+Result: FAIL
+
+CLASS SUMMARY
+----------------------------------------
+Total students: 6
+Class average: 71.33
+Highest average: 91.00
+Lowest average: 55.00
+Passed: 5
+Top performer: Asha Mehta (Roll 1)
